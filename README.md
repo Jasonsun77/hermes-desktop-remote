@@ -21,7 +21,7 @@ Get the latest build from the **[Releases](https://github.com/Jasonsun77/hermes-
 ## Usage / 使用
 
 1. Launch — the first run enters the **remote connection form** directly (no local-install step) / 启动后首次进入远程连接表单（无本地安装步骤）
-2. Enter the backend URL, e.g. `192.168.5.101:9119` / 填后端地址
+2. Enter **your** backend URL, e.g. `192.168.x.x:9119` / 填**你自己的**后端地址
 3. Sign in with the backend's basic-auth username & password / 用后端账号密码登录
 4. Done — the Hermes desktop UI loads / 连上即用
 
@@ -58,7 +58,7 @@ This is an **open public repository** — you are welcome to fork it, open issue
 
 ## Disclaimer / 说明
 
-Designed for private / intranet backends. The example backend address and credentials above are for the author's environment — fill in **your own** backend URL and account. / 本壳为内网/私有后端使用产物，示例地址与账号请替换为你自己的环境。
+Designed for private / intranet backends. On first run, enter **your own** backend URL and account. / 本壳为内网/私有后端使用产物，首次运行时请填写**你自己的**后端地址与账号。
 
 ## License / 许可证
 
